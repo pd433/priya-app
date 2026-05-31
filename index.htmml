@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Programming Quest Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h1>🎮 Programming Quest</h1>
+
+    <div class="card">
+        <h2 id="question">Loading...</h2>
+
+        <div class="options">
+            <button onclick="checkAnswer(this)">Python</button>
+            <button onclick="checkAnswer(this)">Java</button>
+            <button onclick="checkAnswer(this)">HTML</button>
+            <button onclick="checkAnswer(this)">C++</button>
+        </div>
+
+        <p id="result"></p>
+        <h3>Score: <span id="score">0</span></h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
